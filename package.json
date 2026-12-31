@@ -1,0 +1,26 @@
+{
+  "name": "paginainteresanteymisteriosa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "form.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AtomoDeHidrogeno/paginaInteresanteYMisteriosa.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AtomoDeHidrogeno/paginaInteresanteYMisteriosa/issues"
+  },
+  "homepage": "https://github.com/AtomoDeHidrogeno/paginaInteresanteYMisteriosa#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

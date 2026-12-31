@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="pistilo.css">
+    <title>paginaInteresante</title>
+</head>
+
+<body>
+    <form id="formCodigo">
+        <div id="div1">
+            <p id="parr1">inserta codigo (pls)</p>
+
+
+            <input id="inputId" type="text">
+            <button type="submit">intentar codigo muy flipante</button>
+        </div>
+    </form>
+    <p id="exito"></p>
+
+    <div id="recaptcha-box" class="recaptcha-container hidden">
+        <div class="recaptcha-left">
+            <!-- Estados: checkbox / spinner / check verde -->
+            <div id="recaptcha-control" class="recaptcha-control">
+                <div id="captcha-checkbox" class="captcha-checkbox"></div>
+                <div id="captcha-spinner" class="captcha-spinner hidden"></div>
+                <svg id="captcha-check" class="captcha-check hidden" viewBox="0 0 24 24" fill="none">
+                    <path d="M4 12.5L9.5 18L20 6" stroke="#009E55" stroke-width="3.2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </div>
+            <span class="recaptcha-label">I'm not a robot</span>
+        </div>
+
+        <div class="recaptcha-right">
+            <!-- Icono estilo reCAPTCHA -->
+            <svg class="recaptcha-logo" viewBox="0 0 64 64" width="32" height="32">
+                <path d="M32 10a22 22 0 0 1 19.2 11.3l4.3-2.5L52 34l-14.5-3.2 4.6-2.7A13 13 0 0 0 32 19V10z"
+                    fill="#1c3aa9" />
+                <path d="M54 32a22 22 0 0 1-11.3 19.2l2.5 4.3L30 52l3.2-14.5 2.7 4.6A13 13 0 0 0 45 32h9z"
+                    fill="#4285f4" transform="rotate(90 32 32)" />
+                <path d="M32 54a22 22 0 0 1-19.2-11.3l-4.3 2.5L12 30l14.5 3.2-4.6 2.7A13 13 0 0 0 32 45v9z"
+                    fill="#a6a6a6" />
+            </svg>
+            <div class="recaptcha-brand">reCAPTCHA</div>
+            <div class="recaptcha-links">Privacy - Terms</div>
+        </div>
+    </div>
+
+
+    <script src="form.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,26 @@
+# Dependencias (se reinstalan con npm install)
+node_modules/
+
+# Variables de entorno y secretos (¡muy importante!)
+.env
+.env.*
+!.env.example
+
+# Archivos de logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Caché y archivos temporales
+.npm
+.cache/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuraciones del editor (opcional)
+.vscode/
+.idea/

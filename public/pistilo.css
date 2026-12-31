@@ -1,0 +1,114 @@
+#div1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 19.6%;
+}
+
+ #exito {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#parr1{
+    margin: 0;
+}
+
+.recaptcha-container {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 304px;
+  height: 78px;
+  padding: 0 14px;
+  background-color: #f9f9f9;
+  border: 1px solid #d3d3d3;
+  border-radius: 3px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  font-family: Roboto, Arial, sans-serif;
+  box-sizing: border-box;
+  user-select: none;
+}
+
+.recaptcha-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.recaptcha-control {
+  position: relative;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Casilla inicial */
+.captcha-checkbox {
+  width: 24px;
+  height: 24px;
+  background-color: #fff;
+  border: 2px solid #c1c1c1;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.captcha-checkbox:hover {
+  border-color: #9b9b9b;
+}
+
+/* Círculo de carga */
+.captcha-spinner {
+  width: 24px;
+  height: 24px;
+  border: 3px solid #e0e0e0;
+  border-top: 3px solid #4d90fe;
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Check verde final */
+.captcha-check {
+  width: 30px;
+  height: 30px;
+}
+
+.recaptcha-label {
+  font-size: 14px;
+  font-weight: 400;
+  color: #000;
+}
+
+/* Lado derecho (logo y texto) */
+.recaptcha-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.recaptcha-brand {
+  font-size: 10px;
+  color: #555;
+  margin-top: 2px;
+}
+
+.recaptcha-links {
+  font-size: 8px;
+  color: #555;
+}
+
+/* Clase auxiliar para ocultar/mostrar estados */
+.hidden {
+  display: none !important;
+}
