@@ -31,7 +31,7 @@ app.post('/validar', (req, res) => {
 
     if(intentos < 5) {
         if (codigo === process.env.CODIGO) {
-        return res.json({ valido: true, mensaje: '¡Código correcto!' });
+        return res.json({ valido: true, mensaje: 'Será en enero, febrero o marzo.' });
         } else if(regexProhibido.test(codigo)){
             intentos = intentos + 1;
             return res.json({ valido: false, mensaje: '¡67 no está permitido acá!' });
