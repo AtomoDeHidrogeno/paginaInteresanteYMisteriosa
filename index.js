@@ -1,4 +1,6 @@
-process.loadEnvFile();
+if (fs.existsSync('.env')) {
+  process.loadEnvFile();
+}
 
 const express = require('express');
 const path = require('path');
