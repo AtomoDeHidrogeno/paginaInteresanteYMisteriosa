@@ -1,3 +1,5 @@
+const fs = require('fs');
+
 if (fs.existsSync('.env')) {
   process.loadEnvFile();
 }
